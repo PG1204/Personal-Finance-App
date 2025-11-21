@@ -1,0 +1,29 @@
+# Database Configuration
+DATABASE_URL=sqlite:///./finance_app.db
+# For PostgreSQL: DATABASE_URL=postgresql://username:password@localhost/finance_app
+
+# JWT Configuration
+SECRET_KEY=your-super-secret-key-change-this-in-production
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# OpenAI Configuration
+OPENAI_API_KEY=your-openai-api-key-here
+
+# Redis Configuration (for sessions)
+REDIS_URL=redis://localhost:6379
+
+# External API Keys
+PLAID_CLIENT_ID=your-plaid-client-id
+PLAID_SECRET=your-plaid-secret
+PLAID_ENVIRONMENT=sandbox
+
+# Government Data API
+GOVERNMENT_DATA_API_KEY=your-government-data-api-key
+
+# Local Data APIs
+LOCAL_DATA_API_KEY=your-local-data-api-key
+
+# Environment
+ENVIRONMENT=development
+
